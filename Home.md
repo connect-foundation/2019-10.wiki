@@ -1,2 +1,2 @@
-Welcome to the 2019-10 wiki!
-a
+강관훈
+- 우리팀 화이팅 ㅎㅎ
