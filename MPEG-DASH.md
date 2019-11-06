@@ -45,7 +45,7 @@ ffmpeg -y -i ./sample/sample.mp4 -c:a aac -ac 2 -ab 64k -ar 22050 -c:v libx264 -
 
 [Shaka packager](https://google.github.io/shaka-packager/html/) 를 이용하여 각각 다른 품질의 비디오 파일과 오디오 파일을 생성합니다. Shaka packager는 이를 토대로 manifest 파일을 생성합니다.
 
-[MDN-DASH](https://developer.mozilla.org/en-US/docs/Web/HTML/DASH_Adaptive_Streaming_for_HTML_5_Video)에 이해 대한 정확한 흐름이 명시되어 있습니다.
+[MDN-DASH](https://developer.mozilla.org/en-US/docs/Web/HTML/DASH_Adaptive_Streaming_for_HTML_5_Video)에 이에 대한 정확한 흐름이 명시되어 있습니다.
 
 [Structure of an MPEG-DASH MPD](https://www.brendanlong.com/the-structure-of-an-mpeg-dash-mpd.html)
 
