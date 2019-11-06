@@ -2,6 +2,9 @@
 
 [서비스 설명](https://www.ncloud.com/product/media/vodTranscoder)
 [API 설명](https://apidocs.ncloud.com/ko/media/vod_transcoder/)
+[Node.js HTTPS](https://nodejs.org/api/https.html)
+[Example Source](https://github.com/Atercatus/ncloud-example)
+[SWAGGER](https://vodtranscoder.apigw.ntruss.com/apigw/swagger-ui?productId=68t7ynk7rs&apiId=0wkol9llac&stageId=ppn5jlcb3p#/v2/post_jobs)
 
 ### 공통 설정
 
@@ -162,11 +165,11 @@ const fileName = "sample";
 const ext = "png";
 const body = JSON.stringify({
   jobName: "apitest3",
-  storageType: "object",
-  notificationUrl: "http://101.101.163.58:4040/test",
+  storageType: "object", // object storage
+  notificationUrl: "http://101.101.163.58:4040/test", // 완료 응답 받을 서버의 주소
   inputs: [
     {
-      inputBucketName: process.env.BUCKET_NAME,
+      inputBucketName: process.env.BUCKET_NAME, // bucket의 이름
       inputFilePath: "/sample.mp4"
     }
   ],
@@ -180,7 +183,7 @@ const body = JSON.stringify({
     // thumbnailAccessControl: "PRIVATE",
     outputFiles: [
       {
-        presetId: process.env.GENERIC_360P_16_9_ID,
+        presetId: process.env.GENERIC_360P_16_9_ID, // presetID
         outputFileName: `${fileName}360`,
         accessControl: "private"
       },
