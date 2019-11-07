@@ -38,10 +38,8 @@
 ## 김동환
 
 - 어제 한 일
-    - Travis 슬랙 연동 및 암호화
-    - CI CD 전략 수립
+    - NCLOUD VOD transcoder API 호출 및 Notification 기능 적용
 - 오늘 할 일
-    - Travis에서 도커 이미지 변경 테스트
-    - Webhook 이용하여 도커 이미지 버전 체크 및 관련 api 작성 (공부 필요)
+    - Bucket API를 사용할 지 AWS SDK 를 이용한 Bucket 연결을 수행 할 지 의사선택 및 예제 작성
 - 이슈
-    - CI CD 전략에 대한 의논이 필요하다.
+    - 인증 방식이 매우 까다롭다
