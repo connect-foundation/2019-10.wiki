@@ -14,7 +14,7 @@
 - [Git 사용규칙](https://github.com/connect-foundation/2019-10/wiki/%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 
 ## Style Guides
-- [커밋 스타일 가이드](#)
+- [커밋 스타일 가이드](https://github.com/connect-foundation/2019-10/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [이슈 템플릿](#)
 - [풀리퀘스트 템플릿](#)
 
