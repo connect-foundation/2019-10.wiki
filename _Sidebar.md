@@ -24,6 +24,6 @@
 - General Meeting Logs
     - [기획회의_2019_11_04](#)
 
-- [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki/Scrum---)
+- [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki/#Daily Scrum)
 
 - 기술 공유
