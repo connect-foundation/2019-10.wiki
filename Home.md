@@ -5,7 +5,7 @@
 
 - [아이디어기획서](https://docs.google.com/document/d/1Qq7t6CuuEQ46p5sDU_ut150hrnlG0fr0dmHJYE11vHA/edit)
 - [화면기획서](https://docs.google.com/presentation/d/1g41onPACgLDduTXxm5_dQY2NjOSsBzvi5n-KKULAU6U/edit)
-- [기능목록](https://github.com/connect-foundation/2019-10/wiki/Feature-List-(%EB%AF%B8%EC%99%84%EC%84%B1))
+- [기능목록](https://github.com/connect-foundation/2019-10/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 
 ## Rules
 
