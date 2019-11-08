@@ -9,7 +9,7 @@
 ## Rules
 - [그라운드 룰](https://github.com/connect-foundation/2019-10/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/connect-foundation/2019-10/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-10/wiki/%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
+- [Git 사용규칙](https://github.com/connect-foundation/2019-10/wiki/%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 
 ## Style Guides
 - [커밋 스타일 가이드](#)
