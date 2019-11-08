@@ -12,10 +12,10 @@
 - [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-10/wiki/%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 
 ## Style Guides
-- [커밋 스타일 가이드](https://github.com/connect-foundation/2019-02/wiki/04.-Commit-Style-Guide)
-- [이슈 템플릿](https://github.com/connect-foundation/2019-02/wiki/05.-Issue-Template)
-- [풀리퀘스트 템플릿](https://github.com/connect-foundation/2019-02/wiki/06.-PR-Template)
-- [스크럼 템플릿](https://github.com/connect-foundation/2019-02/wiki/07.-Scrum-Template)
+- [커밋 스타일 가이드](#)
+- [이슈 템플릿](#)
+- [풀리퀘스트 템플릿](#)
+- [스크럼 템플릿](#)
 
 ## Meeting Logs
 
