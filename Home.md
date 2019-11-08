@@ -2,11 +2,13 @@
 > 기술 소개, 개발자 커리어 조언, 개발 컨퍼런스 영상 공유 및 스트리밍 웹 서비스입니다. <br>
 
 ## Plans
+
 - [아이디어기획서](https://docs.google.com/document/d/1Qq7t6CuuEQ46p5sDU_ut150hrnlG0fr0dmHJYE11vHA/edit)
 - [화면기획서](https://docs.google.com/presentation/d/1g41onPACgLDduTXxm5_dQY2NjOSsBzvi5n-KKULAU6U/edit)
 - [기능목록](https://github.com/connect-foundation/2019-10/wiki/Feature-List-(%EB%AF%B8%EC%99%84%EC%84%B1))
 
 ## Rules
+
 - [그라운드 룰](https://github.com/connect-foundation/2019-10/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/connect-foundation/2019-10/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Git 사용규칙](https://github.com/connect-foundation/2019-10/wiki/%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
@@ -15,19 +17,15 @@
 - [커밋 스타일 가이드](#)
 - [이슈 템플릿](#)
 - [풀리퀘스트 템플릿](#)
-- [스크럼 템플릿](#)
 
 ## Meeting Logs
 
-#### Sprint Meeting Logs
+### Sprint Meeting Logs
 - [스프린트_1주차](#)
 - [스프린트_2주차](#)
 - [스프린트_3주차](#)
 - [스프린트_4주차](#)
 - [스프린트_5주차](#)
-
-#### General Meeting Logs
-- [기획회의_2019_11_04]()
 
 ## Daily Scrum
 
@@ -40,6 +38,7 @@
 |2019/11/08|[🔥Link]()
 
 ## 기술 공유
+
 - [MPEG-DASH](https://github.com/connect-foundation/2019-10/wiki/MPEG-DASH)
 - [NCLOUD API 설명서](https://github.com/connect-foundation/2019-10/wiki/NCLOUD-API-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
 - [NCLOUD 에서 AWS 로 encoding service를 변경](https://github.com/connect-foundation/2019-10/wiki/NCLOUD-%EC%97%90%EC%84%9C-AWS-%EB%A1%9C-encoding-service%EB%A5%BC-%EB%B3%80%EA%B2%BD)
