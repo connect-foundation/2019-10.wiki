@@ -27,3 +27,5 @@
 - [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki#daily-scrum)
 
 - [기술 공유](https://github.com/connect-foundation/2019-10/wiki#%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
+
+- [Next.js](https://github.com/connect-foundation/2019-10/wiki/Next.js)
