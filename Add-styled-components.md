@@ -84,3 +84,6 @@ try {
   sheet.seal()
 }
 ```
+
+### _document.js 수정
+https://github.com/connect-foundation/2019-10/commit/ec824442a6dd1525a8945a5c9723519544d6afcf
