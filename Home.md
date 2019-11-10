@@ -43,3 +43,4 @@
 - [NCLOUD API 설명서](https://github.com/connect-foundation/2019-10/wiki/NCLOUD-API-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
 - [NCLOUD 에서 AWS 로 encoding service를 변경](https://github.com/connect-foundation/2019-10/wiki/NCLOUD-%EC%97%90%EC%84%9C-AWS-%EB%A1%9C-encoding-service%EB%A5%BC-%EB%B3%80%EA%B2%BD)
 - [Typescript lint 적용하기](https://github.com/connect-foundation/2019-10/wiki/%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-lint-%EB%A3%B0-%EC%A0%81%EC%9A%A9-%EB%B0%8F-commit-%EC%A0%84-lint-%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0)
+- [Remote branch 가져오기](https://github.com/connect-foundation/2019-10/wiki/Remote%EC%97%90-%EC%9E%88%EB%8A%94-%EB%AA%A8%EB%93%A0-branch-%EB%8B%B9%EA%B2%A8%EC%98%A4%EA%B8%B0)
