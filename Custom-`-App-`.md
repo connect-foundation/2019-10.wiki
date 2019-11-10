@@ -46,3 +46,29 @@ Next.js는 자동으로 해당 페이지가 blocking data가 필요로 하지 �
 
 이 기능을 통해 Next.js는 서버 렌더링 및 정적으로 생성 된 페이지가 모두 포함 된 하이브리드 애플리케이션을 생성 할 수 있습니다. 따라서 Next.js 는 항상 기본적으로 빠른 응용 프로그램을 생성합니다.
 
+## Example
+
+### Using `_app.js` for layout
+
+```javascript
+import React from 'react'
+import App from 'next/app'
+
+class Layout extends React.Component {
+  render () {
+    const { children } = this.props
+    return <div className='layout'>{children}</div>
+  }
+}
+
+export default class MyApp extends App {
+  render () {
+    const { Component, pageProps } = this.props
+    return (
+      <Layout>
+        <Component {...pageProps} />
+      </Layout>
+    )
+  }
+}
+```
