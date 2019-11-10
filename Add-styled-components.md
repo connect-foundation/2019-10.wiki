@@ -86,7 +86,7 @@ try {
 ```
 
 ### 프로젝트에 적용
-
+- [commit](https://github.com/connect-foundation/2019-10/commit/ec824442a6dd1525a8945a5c9723519544d6afcf)
 - _app.js
 
 ```javascript
