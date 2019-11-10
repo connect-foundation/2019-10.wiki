@@ -85,5 +85,76 @@ try {
 }
 ```
 
-### _document.js 수정
-https://github.com/connect-foundation/2019-10/commit/ec824442a6dd1525a8945a5c9723519544d6afcf
+### 프로젝트에 적용
+
+- _app.js
+
+```javascript
+import App from "next/app";
+import React from "react";
+import { ThemeProvider } from "styled-components";
+
+const theme = {
+  colors: {
+    primary: "red"
+  }
+};
+
+export default class MyApp extends App {
+  render() {
+    const { Component, pageProps } = this.props;
+    return (
+      <ThemeProvider theme={theme}>
+        <Component {...pageProps} />
+      </ThemeProvider>
+    );
+  }
+}
+```
+
+- _document.js
+
+```javascript
+import Document, { Html, Head, Main, NextScript } from "next/document";
+import { ServerStyleSheet as StyledComponentsSheet } from "styled-components";
+import { ServerStyleSheets as MaterialSheet } from "@material-ui/styles";
+import CssBaseline from "@material-ui/core/CssBaseline";
+
+export default class MyDocument extends Document {
+  static async getInitialProps(ctx) {
+    const styledComponentsSheet = new StyledComponentsSheet();
+    const materialSheet = new MaterialSheet();
+    const originalRenderPage = ctx.renderPage;
+
+    try {
+      ctx.renderPage = () =>
+        originalRenderPage({
+          enhanceApp: App => props =>
+            materialSheet.collect(
+              styledComponentsSheet.collectStyles(
+                <>
+                  <CssBaseline />
+                  <App {...props} />
+                </>
+              )
+            )
+        });
+
+      const initialProps = await Document.getInitialProps(ctx);
+      return {
+        ...initialProps,
+        styles: (
+          <>
+            {initialProps.styles}
+            {materialSheet.getStyleElement()}
+            {styledComponentsSheet.getStyleElement()}
+          </>
+        )
+      };
+    } finally {
+      styledComponentsSheet.seal();
+    }
+  }
+}
+
+```
