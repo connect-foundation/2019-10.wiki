@@ -1,2 +1,2 @@
-- [App component]
-- [Document component]
+- [Custom `<App>`](https://github.com/connect-foundation/2019-10/wiki/Custom-%60-App-%60)
+- [Custom `<Document>`]()
