@@ -12,7 +12,7 @@
 - [그라운드 룰](https://github.com/connect-foundation/2019-10/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코딩 컨벤션](https://github.com/connect-foundation/2019-10/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [Git 사용규칙](https://github.com/connect-foundation/2019-10/wiki/%EA%B9%83%ED%97%99-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
-- [](https://github.com/connect-foundation/2019-10/wiki/%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-lint-%EB%A3%B0-%EC%A0%81%EC%9A%A9-%EB%B0%8F-commit-%EC%A0%84-lint-%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0)
+- [Typescript lint 적용하기](https://github.com/connect-foundation/2019-10/wiki/%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-lint-%EB%A3%B0-%EC%A0%81%EC%9A%A9-%EB%B0%8F-commit-%EC%A0%84-lint-%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0)
 
 ## Style Guides
 - [커밋 스타일 가이드](https://github.com/connect-foundation/2019-10/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C)
