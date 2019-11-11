@@ -38,6 +38,9 @@
 |2019/11/08|[🔥Link](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.08)
 |2019/11/11|[🔥Link](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.11)
 
+## Database
+[Database Schema](https://github.com/connect-foundation/2019-10/wiki/Database)
+
 ## 회고
 |date|회고|
 |---|---|
