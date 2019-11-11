@@ -21,7 +21,7 @@
     - [스프린트_5주차](#)
 
 - 회고
-    - [회고_2주차](#)
+    - [회고_2주차](https://github.com/connect-foundation/2019-10/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 - [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki#daily-scrum)
 
