@@ -20,8 +20,8 @@
     - [스프린트_4주차](#)
     - [스프린트_5주차](#)
 
-- General Meeting Logs
-    - [기획회의_2019_11_04](#)
+- 회고
+    - [회고_2주차](#)
 
 - [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki#daily-scrum)
 
