@@ -1,7 +1,7 @@
 - Plans
     - [아이디어기획서](https://docs.google.com/document/d/1Qq7t6CuuEQ46p5sDU_ut150hrnlG0fr0dmHJYE11vHA/edit)
     - [화면기획서](https://docs.google.com/presentation/d/1g41onPACgLDduTXxm5_dQY2NjOSsBzvi5n-KKULAU6U/edit)
-    - [기능목록](https://github.com/connect-foundation/2019-10/wiki/Feature-List-(%EB%AF%B8%EC%99%84%EC%84%B1))
+    - [기능목록](https://github.com/connect-foundation/2019-10/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
 
 - Rules
     - [그라운드 룰](https://github.com/connect-foundation/2019-10/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
