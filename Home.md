@@ -21,7 +21,7 @@
 ## Meeting Logs
 
 ### Sprint Meeting Logs
-- [스프린트_1주차](#)
+- [스프린트_1주차](https://github.com/connect-foundation/2019-10/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)
 - [스프린트_2주차](#)
 - [스프린트_3주차](#)
 - [스프린트_4주차](#)
