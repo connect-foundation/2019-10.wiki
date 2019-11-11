@@ -39,7 +39,7 @@
 |2019/11/11|[🔥Link](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.11)
 
 ## Database
-[Database Schema](https://github.com/connect-foundation/2019-10/wiki/Database)
+[Database Schema](https://github.com/connect-foundation/2019-10/wiki/Database-Schema)
 
 ## 회고
 |date|회고|
