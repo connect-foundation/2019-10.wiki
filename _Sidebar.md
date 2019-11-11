@@ -9,10 +9,9 @@
     - [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-10/wiki/Git-flow-&-CI-CD)
 
 - Style Guides
-    - [커밋 스타일 가이드](#)
+    - [커밋 스타일 가이드](https://github.com/connect-foundation/2019-10/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C)
     - [이슈 템플릿](#)
     - [풀리퀘스트 템플릿](#)
-    - [스크럼 템플릿](#)
 
 - Sprint Meeting Logs
     - [스프린트_1주차](#)
