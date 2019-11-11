@@ -38,6 +38,16 @@
 |2019/11/08|[🔥Link](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.08)
 |2019/11/11|[🔥Link](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.11)
 
+## 회고
+|date|회고|
+|---|---|
+|2주차|[link](#)
+|3주차|[link](#)
+|4주차|[link](#)
+|5주차|[link](#)
+|6주차|[link](#)
+
+
 ## 기술 공유
 
 - [MPEG-DASH](https://github.com/connect-foundation/2019-10/wiki/MPEG-DASH)
