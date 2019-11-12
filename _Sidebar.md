@@ -29,4 +29,4 @@
 
 - [Next.js](https://github.com/connect-foundation/2019-10/wiki/Next.js)
 
--[Database](https://github.com/connect-foundation/2019-10/wiki/Database)
+- [Database](https://github.com/connect-foundation/2019-10/wiki/Database)
