@@ -31,8 +31,8 @@
 |월|화|수|목|금|
 |---|---|---|---|---|
 |:fire:[11.04](https://github.com/connect-foundation/2019-10/wiki/Scrum---2019.11.04)|:fire:[11.05](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.05)|:fire:[11.06](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.06)|:fire:[11.07](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.07)|:fire:[11.08](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.08)|
-|:fire:[11.11]|:fire:[11.12]|:fire:[11.13]|:fire:[11.14]|:fire:[11.15]|
-|:fire:[11.18]|:fire:[11.19]|:fire:[11.20]|:fire:[11.21]|:fire:[11.22]|
+|:fire:[11.11](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.11)|:fire:[11.12](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.12)|:fire:[11.13](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.13)|:fire:[11.14](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.14)|:fire:[11.15](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.15)|
+|:fire:[11.18](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.18)|:fire:[11.19](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.19)|:fire:[11.20](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.20)|:fire:[11.21](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.21)|:fire:[11.22](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.22)|
 |:fire:[11.25]|:fire:[11.26]|:fire:[11.27]|:fire:[11.28]|:fire:[11.29]|
 |:fire:[12.02]|:fire:[12.03]|:fire:[12.04]|:fire:[12.05]|:fire:[12.06]|
 |:fire:[12.09]|:fire:[12.10]|:fire:[12.11]|:fire:[12.12]|:fire:[12.13]|
