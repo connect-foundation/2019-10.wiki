@@ -29,8 +29,8 @@
 
 ## Daily Scrum
 
-|---|---|---|---|---|
-| [🔥2019/11/04](https://github.com/connect-foundation/2019-10/wiki/Scrum---2019.11.04) | [🔥2019/11/05] (https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.05) | [🔥2019/11/06](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.06) | [🔥2019/11/07](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.07) | [🔥2019/11/08](https://github.com/connect-foundation/2019-10/wiki/Scrum-2019.11.08) |
+|---|---|---|---|
+|으|아|으|아|
 
 
 ## Database
