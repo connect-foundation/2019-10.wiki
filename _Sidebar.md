@@ -26,7 +26,7 @@
 - [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki#daily-scrum)
 
 - [기술 공유](https://github.com/connect-foundation/2019-10/wiki#%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
-    - [기술공유 발표 2주차](https://drive.google.com/open?id=13dh-C1zJu0gfMH_CpTZNSMISERxkbiz5)
+    - [기술공유 발표 2주차](https://drive.google.com/file/d/18ws8-HhRO4m692GJmhJlVKwisfKw6dIh/view?usp=sharing)
 - [Next.js](https://github.com/connect-foundation/2019-10/wiki/Next.js)
 
 - [Database](https://github.com/connect-foundation/2019-10/wiki/Database)
