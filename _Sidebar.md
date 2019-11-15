@@ -20,15 +20,13 @@
     - [스프린트_4주차](#)
     - [스프린트_5주차](#)
 
-- 기술공유
-    - [기술공유_1주차](#)
 - 회고
     - [회고_2주차](https://github.com/connect-foundation/2019-10/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 - [Daily Scrum](https://github.com/connect-foundation/2019-10/wiki#daily-scrum)
 
 - [기술 공유](https://github.com/connect-foundation/2019-10/wiki#%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
-
+    - [기술공유 발표 2주차](https://drive.google.com/open?id=13dh-C1zJu0gfMH_CpTZNSMISERxkbiz5)
 - [Next.js](https://github.com/connect-foundation/2019-10/wiki/Next.js)
 
 - [Database](https://github.com/connect-foundation/2019-10/wiki/Database)
