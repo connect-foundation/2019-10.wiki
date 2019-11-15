@@ -45,7 +45,7 @@
 ## 회고
 |date|회고|
 |---|---|
-|2주차|[link](#)
+|2주차|[link](https://github.com/connect-foundation/2019-10/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 |3주차|[link](#)
 |4주차|[link](#)
 |5주차|[link](#)
