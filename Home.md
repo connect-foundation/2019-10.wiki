@@ -61,3 +61,5 @@
 - [Remote branch 가져오기](https://github.com/connect-foundation/2019-10/wiki/Remote%EC%97%90-%EC%9E%88%EB%8A%94-%EB%AA%A8%EB%93%A0-branch-%EB%8B%B9%EA%B2%A8%EC%98%A4%EA%B8%B0)
 - [Typeorm](https://github.com/connect-foundation/2019-10/wiki/DB-Migration)
 - [나눔스퀘어 폰트 적용](https://github.com/connect-foundation/2019-10/wiki/%EB%82%98%EB%88%94%EC%8A%A4%ED%80%98%EC%96%B4-%ED%8F%B0%ED%8A%B8-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+- [Font css antialiasing](https://github.com/connect-foundation/2019-10/wiki/Font-css-antialiasing)
+- [Material UI Grid 전략](https://github.com/connect-foundation/2019-10/wiki/Material-UI-Grid-%EC%A0%84%EB%9E%B5)
