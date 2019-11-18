@@ -64,3 +64,4 @@
 - [Font css antialiasing](https://github.com/connect-foundation/2019-10/wiki/Font-css-antialiasing)
 - [Material UI Grid 전략](https://github.com/connect-foundation/2019-10/wiki/Material-UI-Grid-%EC%A0%84%EB%9E%B5)
 - [Ncloud 서버 접속 방법](https://github.com/connect-foundation/2019-10/wiki/Ncloud-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- [Nextjs config](https://jaketrent.com/post/environment-variables-in-nextjs/)
