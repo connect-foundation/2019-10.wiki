@@ -29,4 +29,4 @@
     - [기술공유 발표 2주차](https://drive.google.com/file/d/18ws8-HhRO4m692GJmhJlVKwisfKw6dIh/view?usp=sharing)
 - [Next.js](https://github.com/connect-foundation/2019-10/wiki/Next.js)
 
-- [Database](https://github.com/connect-foundation/2019-10/wiki/Database)
+- [Database](https://github.com/connect-foundation/2019-10/wiki#database)
