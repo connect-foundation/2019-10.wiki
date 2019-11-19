@@ -65,3 +65,4 @@
 - [Material UI Grid 전략](https://github.com/connect-foundation/2019-10/wiki/Material-UI-Grid-%EC%A0%84%EB%9E%B5)
 - [Ncloud 서버 접속 방법](https://github.com/connect-foundation/2019-10/wiki/Ncloud-%EC%84%9C%EB%B2%84-%EC%A0%91%EC%86%8D-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [Nextjs config](https://jaketrent.com/post/environment-variables-in-nextjs/)
+- [Pre-signed url 을 이용한 S3 업로드](https://github.com/connect-foundation/2019-10/wiki/Pre-signed-url-%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-S3-%EC%97%85%EB%A1%9C%EB%93%9C)
