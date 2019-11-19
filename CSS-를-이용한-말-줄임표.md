@@ -1,9 +1,3 @@
----
-title: "multi-line 일 경우 말줄임표 사용하기"
-excerpt: "multi-line 일 경우 말줄임표 사용하기"
-last_modified_at: 2019-11-19T20:34:00
----
-
 ## multi-line 에서의 말줄임표
 
 한줄일 경우 `text-overflow:ellipsis` 를 사용하면 말 줄임표를 사용 할 수 있다.
