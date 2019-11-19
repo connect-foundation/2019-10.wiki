@@ -1,10 +1,4 @@
----
-title: "AWS lambda 설정 및 Pre-signed url 반환"
-excerpt: "AWS lambda 설정 및 Pre-signed url 반환"
-last_modified_at: 2019-11-17T20:34:00
----
-
-## Pre-signed url
+## Pre signed url 을 이용한 S3 업로드
 
 브라우저에서 우리가 구현할 서버에 파일을 업로드하고 다시 서버에서 S3 버킷으로 업로드 하는 과정은 자원이 많이 소모되고 비효율적이라고 판단되어 브라우저에서 S3 버킷으로 다이렉트로 접근하도록 설계했습니다.
 
