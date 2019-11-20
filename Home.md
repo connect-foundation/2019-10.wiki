@@ -67,3 +67,4 @@
 - [Nextjs config](https://jaketrent.com/post/environment-variables-in-nextjs/)
 - [Pre-signed url 을 이용한 S3 업로드](https://github.com/connect-foundation/2019-10/wiki/Pre-signed-url-%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-S3-%EC%97%85%EB%A1%9C%EB%93%9C)
 - [CSS를 이용한 말 줄임표](https://github.com/connect-foundation/2019-10/wiki/CSS-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A7%90-%EC%A4%84%EC%9E%84%ED%91%9C)
+- [AWS Elastic Transcoder를 이용해 MPEG DASH manifest 파일 생성](https://github.com/connect-foundation/2019-10/wiki/AWS-Elastic-Transcoder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-MPEG-DASH-manifest-%ED%8C%8C%EC%9D%BC-%EC%83%9D%EC%84%B1)
