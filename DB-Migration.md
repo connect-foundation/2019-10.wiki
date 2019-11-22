@@ -33,3 +33,4 @@ TYPEORM_MIGRATIONS_DIR=src/migration  // 새 migration 파일을 생성할 디�
 ### 참조
 - [Typeorm-cli](https://github.com/typeorm/typeorm/blob/master/docs/using-cli.md)
 - [Typeorm-migration](https://github.com/typeorm/typeorm/blob/master/docs/migrations.md)
+- [Typeorm Using Configuration](https://github.com/typeorm/typeorm/blob/master/docs/using-ormconfig.md)
