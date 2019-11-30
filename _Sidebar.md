@@ -7,6 +7,7 @@
     - [그라운드 룰](https://github.com/connect-foundation/2019-10/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
     - [코딩 컨벤션](https://github.com/connect-foundation/2019-10/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
     - [Git flow 와 CI/CD](https://github.com/connect-foundation/2019-10/wiki/Git-flow-&-CI-CD)
+    - [서버사이드 애플리케이션 모듈 로직 참조 방법](https://github.com/connect-foundation/2019-10/wiki/%EC%84%9C%EB%B2%84%EC%82%AC%EC%9D%B4%EB%93%9C-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%AA%A8%EB%93%88-%EB%A1%9C%EC%A7%81-%EC%B0%B8%EC%A1%B0-%EB%B0%A9%EB%B2%95)
 
 - Style Guides
     - [커밋 스타일 가이드](https://github.com/connect-foundation/2019-10/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C)
