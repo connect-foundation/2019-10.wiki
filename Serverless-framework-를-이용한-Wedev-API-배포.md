@@ -4,7 +4,8 @@
 
 ## 배포 방법
 1. `npm run build` 를 이용하여 배포 파일을 생성한다.
-2. 개발용 배포를 위해서는 `sls deploy -s dev --alias [여러분의 github id. 모두 소문자로 작성하셔야합니다. ex) atercatus]
+2. 개발용 배포를 위해서는 `sls deploy -s dev --alias [여러분의 github id]. 모두 소문자로 작성하셔야합니다. 
+ex) atercatus`
 3. 서버용 배포를 위해서는 `sls deploy -s prod --retain` retain은 버전 유지를 의미합니다.
 
 ### serverless.xml
