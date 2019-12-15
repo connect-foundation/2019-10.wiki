@@ -61,3 +61,4 @@
 - [AWS SNS 구독 확인하기](https://github.com/connect-foundation/2019-10/wiki/AWS-SNS-%EA%B5%AC%EB%8F%85-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
 - [Value object VS Data transfer object](https://github.com/connect-foundation/2019-10/wiki/Value-object-VS-Data-transfer-object)
 - [serverless 모듈을 이용한 lambda 배포](https://github.com/connect-foundation/2019-10/wiki/Serverless-framework-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-Wedev-API-%EB%B0%B0%ED%8F%AC)
+- [Front-end 배포 방법](https://github.com/connect-foundation/2019-10/wiki/Front-end-%EB%B0%B0%ED%8F%AC-%EB%B0%A9%EB%B2%95)
