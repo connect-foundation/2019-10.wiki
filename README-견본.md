@@ -58,7 +58,7 @@ AWS Lambda를 활용하여 서버리스 아키텍쳐를 구축했습니다. 서�
 
 Wedev 클라이언트 애플리케이션은 다음과 같은 아키텍쳐를 가집니다.
 
-
+![](https://user-images.githubusercontent.com/17868599/70890761-297c9580-2029-11ea-9a6a-a34b5a67e41d.png)
 
 - 서버
 
