@@ -64,7 +64,7 @@ Wedev 클라이언트 애플리케이션은 다음과 같은 아키텍쳐를 가
 
 ### 서버
 
-![](https://user-images.githubusercontent.com/17868599/70895314-0dc9bd00-2032-11ea-87af-40593bf22c34.png)
+![](https://user-images.githubusercontent.com/17868599/70904095-e54abe80-2043-11ea-94a3-a1dd517a3e06.png)
 
 
 
