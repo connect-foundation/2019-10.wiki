@@ -81,13 +81,19 @@ Wedev 서버 애플리케이션은 다음과 같은 아키텍쳐를 가집니다
 - 
 
 ## 인증 아키텍쳐 구성
-- 사용자가 로그인 버튼을 클릭하면, GitHub 로그인 페이지가 나옵니다.
-- 깃헙 로그인을 성공하게되면 콜백 URL로 요청을 보냅니다.
-- 콜백 URL은 Auth Module입니다.
-- Auth Module은 code라는 string값을 받습니다.
-- Auth Module은 얻은 code로 Third Party Module에게 AccessToken을 달라고 요청합니다. 
-- AccessToken을 달라고 요청받은 Third Party Module은 GitHub API Module에게 요청을합니다. 
-- GitHub API Module은 GitHub API에게 Access Token을 요청합니다.
-- Auth Module은 응답받은 Access Token을 토대로 GitHub API에게 User 정보를 달라고 요청합니다. 이때 요청과정은 Auth Module -> Third Party Module -> GitHub API Module -> GitHub API 입니다.
-- 받은 user 정보가 우리 DB에 있는지 AuthService와 UserRepository를 통해 확인합니다.
-- 
+- 깃헙 인증 페이지
+- 깃헙 로그인을 성공하게되면 Callback URL 로 Redirect
+- Callback URL에 대한 응답은 Auth Module이 담당합니다
+- 인증이 성공하면 github 으로 부터 code라는 문자열을 받습니다
+- Auth Module은 얻은 code로 Third Party Module 에게 Github AccessToken을 달라고합니다. Third Party Module는 많은 api와 연결고리를 가집니다
+- 대리인의 성격을 띄는 Third party Module은 들어온 요청에 맞게 Github API module로 부터 주입받은 서비스를 사용합니다
+- GitHub API Module은 받은 code를 통해서 Github Api를 이용해 Access Token을 요청합니다
+- Auth Module은 응답받은 Access Token을 토대로 GitHub API에게 GIthub 유저 정보를 달라고 요청합니다. 이때 요청과정은 Auth Module -> Third Party Module -> GitHub API Module -> GitHub API 입니다.
+- 받은 user 정보가 우리 DB에 있는지 AuthService가 확인합니다.
+- 만약 user 정보가 없다면, 회원가입을 해야합니다.
+- 회원가입을 위해서 Access Token을 포함한 User 데이터를 저장합니다 그리고 회원가입 페이지로 리다이렉트 합니다
+- 사용자가 회원가입 폼을 작성해서 제출을 합니다
+- User Module이 이 요청을 수신하여 문제가 없으면 쿠키에 녹아져 있는 Access token 과 아바타 등의 GIthub user 정보와 함께 디비에 저장합니다.
+- 회원가입이 되면 로그인을 자동으로 실행해야합니다
+- user-serializer 모듈을 이용해서 세션 테이블에 회원정보를 serialize 하고, 그에 해당하는 id를 쿠키에 녹여서 메인페이지로 리다이렉트를 합니다
+- 그후 user-serializer가 Serialize 할 수 있게 값을 정제를 해서 user-session-module에게 insert를 하면 user-session-module이 ElastiCache에 저장합니다
