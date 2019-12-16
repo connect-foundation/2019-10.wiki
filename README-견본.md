@@ -58,7 +58,9 @@ AWS Lambda를 활용하여 서버리스 아키텍쳐를 구축했습니다. 서�
 
 Wedev 클라이언트 애플리케이션은 다음과 같은 아키텍쳐를 가집니다.
 
-![](https://user-images.githubusercontent.com/17868599/70890761-297c9580-2029-11ea-9a6a-a34b5a67e41d.png)
+![](https://user-images.githubusercontent.com/17868599/70891944-8f6a1c80-202b-11ea-8f8b-eb7c4d565fdc.png)
+
+사용자가 cloudfront를 가르키는 주소에 접근하면 cloudfront에서 설정된 lambda@edge를 호출하게 됩니다. lamdba@edge는 사용자와 가장 가까운 위치에서 lambda 코드를 호출하여 빠르게 연산을 처리할 수 있는 서비스 입니다. 여기서 사용자가 요청한 페이지가 서버사이드 렌더링 연산이 필요한 경우에는 람다 함수를 통해 ssr을 처리합니다. 이미지와 같은 static 파일은 람다 함수를 거치지 않고 s3에서 가져오게 됩니다.
 
 - 서버
 
