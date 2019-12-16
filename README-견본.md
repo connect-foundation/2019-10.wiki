@@ -72,4 +72,13 @@ Wedev 클라이언트 애플리케이션은 다음과 같은 아키텍쳐를 가
 - 
 
 ## 인증 아키텍쳐 구성
+- 사용자가 로그인 버튼을 클릭하면, GitHub 로그인 페이지가 나옵니다.
+- 깃헙 로그인을 성공하게되면 콜백 URL로 요청을 보냅니다.
+- 콜백 URL은 Auth Module입니다.
+- Auth Module은 code라는 string값을 받습니다.
+- Auth Module은 얻은 code로 Third Party Module에게 AccessToken을 달라고 요청합니다. 
+- AccessToken을 달라고 요청받은 Third Party Module은 GitHub API Module에게 요청을합니다. 
+- GitHub API Module은 GitHub API에게 Access Token을 요청합니다.
+- Auth Module은 응답받은 Access Token을 토대로 GitHub API에게 User 정보를 달라고 요청합니다. 이때 요청과정은 Auth Module -> Third Party Module -> GitHub API Module -> GitHub API 입니다.
+- 받은 user 정보가 우리 DB에 있는지 AuthService와 UserRepository를 통해 확인합니다.
 - 
