@@ -35,7 +35,7 @@
 - TypeORM
 
 ### Database
-- MySql
+- MySQL
 - Redis
 
 ### Cloud Services
