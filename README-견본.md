@@ -60,7 +60,7 @@ Mobile First Approach란, 모바일 기기의 웹 브라우저로 접속한 사�
 
 ### Mobile First 디자인
 
-![](https://user-images.githubusercontent.com/17868599/70995868-e566bf00-2114-11ea-87ee-d7facbd0be5f.png)
+![](https://user-images.githubusercontent.com/17868599/70997561-bc482d80-2118-11ea-9666-2c78d9a1c1f8.png)
 
 Mobile First 디자인은 제약된 작은 화면에서 제품 디자인을 시작해서 태블릿과 데스크톱으로 디자인을 확장하는 기법을 말합니다. Wedev는 디자인 과정에서 모바일 화면에서의 UI/UX를 먼저 작성한 후에 데스크톱 화면에서의 UI/UX를 그렸습니다.
 
