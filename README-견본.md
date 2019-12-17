@@ -60,11 +60,27 @@ Mobile First Approach란, 모바일 기기의 웹 브라우저로 접속한 사�
 
 ### Mobile First 디자인
 
-Mobile First 디자인은 제약된 작은 화면에서 제품 디자인을 시작해서 태블릿과 데스크톱으로 디자인을 확장하는 기법을 말합니다. Wedev는 디자인 과정에서 모바일 화면에서의 UI/UX를 먼저 작성한 후에 데스크톱 화면에서의 UI/UX를 그렸습니다.
-
 ![](https://user-images.githubusercontent.com/17868599/70995868-e566bf00-2114-11ea-87ee-d7facbd0be5f.png)
 
-- Mobile First 스타일링
+Mobile First 디자인은 제약된 작은 화면에서 제품 디자인을 시작해서 태블릿과 데스크톱으로 디자인을 확장하는 기법을 말합니다. Wedev는 디자인 과정에서 모바일 화면에서의 UI/UX를 먼저 작성한 후에 데스크톱 화면에서의 UI/UX를 그렸습니다.
+
+### Mobile First 스타일링
+
+Mobile First Approach 전략에 따라 스타일 규칙 또한 Mobile First로 작성합니다. 
+
+```
+export const Container = styled.div`
+  padding-top: 6.4rem;
+  background-color: #383d3f;
+
+  @media only screen and (min-width: ${BREAKPOINT}px) {
+    width: 22rem;
+    height: 100%;
+  }
+`;
+``` 
+
+위와 같이, 기본 스타일은 모바일에서 사용할 스타일을 먼저 작성하고 media query를 작성하여 그 내부에는 데스크톱에 추가될 속성을 작성합니다. 일반적으로 모바일 화면이 데스크톱 화면보다 간결하다는 특징이 있습니다. 만약에 위와 같이 Mobile First 스타일 대신에 Desktop First 접근 방법으로 스타일을 작성한다면 미디어 쿼리에서 속성을 취소하는 코드를 작성해야 하기 때문에 불필요한 코드량이 늘어난다는 단점이 있습니다. 따라서 Mobile First 스타일 전략을 통해 보다 간결한 코드를 작성할 수 있습니다.
 
 ## 🎨 서버사이드 렌더링
 - SEO를 위한 고민
