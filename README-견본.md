@@ -22,8 +22,29 @@
 
 ## 로컬 머신에서 실행하기
 ## 기술 스택
-- 클라이언트
-- 서버
+
+### 클라이언트
+- Next.js
+- TypeScript
+- react-fetching-library
+- Material-UI
+
+### 서버
+- NestJS
+- TypeScript
+- TypeORM
+
+### 데이터베이스
+- MySql
+- Redis
+
+### 인프라
+- AWS Lambda
+- AWS Cloudfront
+- AWS Elastic Transcoder
+- AWS S3
+- AWS RDS
+- AWS ElastiCache
 
 ## Git 커밋 및 브랜치 전략
 - Git 커밋 전략
