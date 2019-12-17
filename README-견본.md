@@ -51,8 +51,19 @@
 - 브랜치 전략
 
 ## 📱 Mobile First Approach
-- Mobile First Approach란?
-- Mobile First 디자인
+
+Wedev는 UI 디자인 단계부터 Mobile First Approach 전략으로 설계되고 개발되었습니다.
+
+### Mobile First Approach란?
+
+Mobile First Approach란, 모바일 기기의 웹 브라우저로 접속한 사용자를 중심에 두고 생각하는 사고방식 입니다. 인터넷 트래픽에서 모바일 웹 트래픽이 데스크톱의 것을 추월한지 오래이기 때문에 다수 이용자인 모바일 웹을 중심에 두고 생각하는것이 당연하게 되었습니다. 기획 및 디자인 과정에서 모바일 웹 사용자의 UI/UX를 먼저 고려하고 그 다음으로 데스크톱 이용자의 UI/UX를 고민하게 됩니다.
+
+### Mobile First 디자인
+
+Mobile First 디자인은 제약된 작은 화면에서 제품 디자인을 시작해서 태블릿과 데스크톱으로 디자인을 확장하는 기법을 말합니다. Wedev는 디자인 과정에서 모바일 화면에서의 UI/UX를 먼저 작성한 후에 데스크톱 화면에서의 UI/UX를 그렸습니다.
+
+![](https://user-images.githubusercontent.com/17868599/70995868-e566bf00-2114-11ea-87ee-d7facbd0be5f.png)
+
 - Mobile First 스타일링
 
 ## 🎨 서버사이드 렌더링
