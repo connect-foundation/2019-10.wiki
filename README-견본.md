@@ -68,7 +68,7 @@ Mobile First 디자인은 제약된 작은 화면에서 제품 디자인을 시�
 
 Mobile First Approach 전략에 따라 스타일 규칙 또한 Mobile First로 작성합니다. 
 
-```
+```js
 export const Container = styled.div`
   padding-top: 6.4rem;
   background-color: #383d3f;
