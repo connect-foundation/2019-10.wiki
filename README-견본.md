@@ -23,22 +23,22 @@
 ## 로컬 머신에서 실행하기
 ## 기술 스택
 
-### 클라이언트
+### Client
 - Next.js
 - TypeScript
 - react-fetching-library
 - Material-UI
 
-### 서버
+### Server
 - NestJS
 - TypeScript
 - TypeORM
 
-### 데이터베이스
+### Database
 - MySql
 - Redis
 
-### 인프라
+### Cloud Services
 - AWS Lambda
 - AWS Cloudfront
 - AWS Elastic Transcoder
