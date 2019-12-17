@@ -46,7 +46,7 @@
 - AWS RDS
 - AWS ElastiCache
 
-## ᛅ Git 커밋 및 브랜치 전략
+## ♆ Git 커밋 및 브랜치 전략
 - Git 커밋 전략
 - 브랜치 전략
 
