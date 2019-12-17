@@ -21,7 +21,7 @@
 - [인증 아키텍쳐 구성](#인증-아키텍쳐-구성)
 
 ## 로컬 머신에서 실행하기
-## 기술 스택
+## 📚기술 스택
 
 ### Client
 - Next.js
@@ -46,25 +46,25 @@
 - AWS RDS
 - AWS ElastiCache
 
-## Git 커밋 및 브랜치 전략
+## ᛅGit 커밋 및 브랜치 전략
 - Git 커밋 전략
 - 브랜치 전략
 
-## Mobile First Approach
+## 📱Mobile First Approach
 - Mobile First Approach란?
 - Mobile First 디자인
 - Mobile First 스타일링
 
-## 서버사이드 렌더링
+## 🎨서버사이드 렌더링
 - SEO를 위한 고민
 - Next.js
 
-## 클라이언트 API 데이터 요청
+## 🦘클라이언트 API 데이터 요청
 - 클라이언트 캐싱 기능
 - 간결한 interface
 - react-fetching-library
 
-## HTTP Adaptive Streaming
+## 🐍HTTP Adaptive Streaming
 - MPEG-DASH란?
 - shaka player로 동영상 재생
 
