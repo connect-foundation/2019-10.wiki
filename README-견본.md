@@ -147,6 +147,7 @@ export const Container = styled.div`
 
 ## 🎨 서버사이드 렌더링
 - SEO를 위한 고민
+- 더 나은 UX를 위한 고민
 - Next.js
 
 ## 📥 클라이언트 API 데이터 요청
