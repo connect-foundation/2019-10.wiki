@@ -48,34 +48,11 @@ npm run typeorm migration:run
 
 ## 📚기술 스택
 
-### Client
-- Next.js
-- TypeScript
-- react-fetching-library
-- Material-UI
+다음과 같은 기술을 사용하여 서비스를 제작했습니다.
 
-### Server
-- NestJS
-- TypeScript
-- TypeORM
-
-### Database
-- MySQL
-- Redis
-
-### Cloud Services
-- AWS Lambda
-- AWS Cloudfront
-- AWS Elastic Transcoder
-- AWS S3
-- AWS RDS
-- AWS ElastiCache
-
-| Client                                                        | Server                          | Database        | Cloud Services                                                                              |   |
-|---------------------------------------------------------------|---------------------------------|-----------------|---------------------------------------------------------------------------------------------|---|
-| - Next.js - TypeScript - react-fetching-library - Material-UI | - NestJS - TypeScript - TypeORM | - MySQL - Redis | - AWS Lambda - AWS Cloudfront - AWS Elastic Transcoder - AWS S3 - AWS RDS - AWS ElastiCache |   |
-|                                                               |                                 |                 |                                                                                             |   |
-|                                                               |                                 |                 |                                                                                             |   |
+| Client                                                        | Server                          | Database        | Cloud Services                                                                              |
+|---------------------------------------------------------------|---------------------------------|-----------------|---------------------------------------------------------------------------------------------|
+| - Next.js - TypeScript - react-fetching-library - Material-UI | - NestJS - TypeScript - TypeORM | - MySQL - Redis | - AWS Lambda - AWS Cloudfront - AWS Elastic Transcoder - AWS S3 - AWS RDS - AWS ElastiCache |
 
 ## ♆ Git 커밋 및 브랜치 전략
 
