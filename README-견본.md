@@ -1,14 +1,14 @@
 <div align="center">
   <img alt="DEV" src="https://user-images.githubusercontent.com/17868599/70886819-c6d2cc00-201f-11ea-85e0-e6cee0ebe4ce.png" width="500px">
-  <h1>wedev.tv 👩‍💻👨‍💻</h1>
+  <h1><a href="https://wedev.tv" target="_blank">wedev.tv</a> 👩‍💻👨‍💻</h1>
   <strong>개발자의, 개발자들에 의한, 개발자를 위한 동영상 스트리밍.</strong>
 </div>
 
-## 🤔wedev.tv는 무엇인가요?
+## 🤔 wedev.tv는 무엇인가요?
 
 Wedev.tv(또는 wedev, 위데브)는 소프트웨어 개발자들이 소프트웨어 기술과 관련된 동영상을 공유하고, 의견을 나누며 커리어 프로필을 작성할 수 있는 곳입니다. 컨퍼런스 발표, 프로그래밍 강의, 기술 설명과 같은 동영상을 한 데 모아보고, 기술에 대한 건설적인 토론을 할 수 있는 커뮤니티를 의도로 기획되었습니다.
 
-## 📝목차
+## 📝 목차
 
 - [로컬 머신에서 실행하기](#로컬-머신에서-실행하기)
 - [기술 스택](#기술-스택)
