@@ -24,6 +24,23 @@
 - [인증 아키텍쳐 구성](#인증-아키텍쳐-구성)
 
 ## 💻로컬 머신에서 실행하기
+
+**client**
+```
+npm install
+npm run start
+```
+
+**server**
+```
+npm install
+npm run start
+```
+
+**typeorm -> migration을 적용할 때**
+```
+ npm run typeorm migration:run 
+```
 ## 📚기술 스택
 
 ### Client
