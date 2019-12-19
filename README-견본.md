@@ -40,7 +40,7 @@ npm install
 npm run start:dev
 ```
 
-### 데이터베이스 migration을 적용
+### 데이터베이스 migration
 
 ```
 cd packages/typeorm
