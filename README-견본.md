@@ -25,22 +25,28 @@
 
 ## 💻로컬 머신에서 실행하기
 
-**client**
+### Client
 ```
+cd packages/client
 npm install
-npm run start
+npm run dev
 ```
 
-**server**
+### Server
+
 ```
+cd packages/server
 npm install
-npm run start
+npm run start:dev
 ```
 
-**typeorm -> migration을 적용할 때**
+### 데이터베이스 migration을 적용
+
 ```
- npm run typeorm migration:run 
+cd packages/typeorm
+npm run typeorm migration:run 
 ```
+
 ## 📚기술 스택
 
 ### Client
