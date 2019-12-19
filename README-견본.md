@@ -72,7 +72,7 @@ Git을 활용하여 협업할 때 다음과 같은 commit 및 브랜치 명명 �
 
 ### Commit 전략
 
-커밋 제목의 형식은 다음과 같습니다.
+Commit 제목의 형식은 다음과 같습니다.
 
 ```
 [server ? client] | <type>(<scope>): <subject>
@@ -92,34 +92,16 @@ Git을 활용하여 협업할 때 다음과 같은 commit 및 브랜치 명명 �
 - issue: 이슈에 대한 상세한 설명이 필요한 경우 해당 이슈의 링크를 첨부합니다.
 - 참조: 해당 커밋을 작성하기 위해 참고한 링크를 첨부합니다.
 
-### - Git 커밋 전략
-#### Format
-```
- [server ? client] | <type>(<scope>): <subject>
- <BLANK LINE>
- <body>
- <BLANK LINE>
- <Fixes>(optional) <link>
- <BLANK LINE>
-```
-- server 와 client 둘 다 포함 될 경우 `[server & client]` 로 작성한다.
-- **subject**와 **body**를 한글로 작성하고, 그 외엔 영어로 작성합니다.
-- **type** : 어떤 의도로 커밋했는지를 type에 명시합니다. 자세한 사항은 아래서 설명 참조
-- **scope** :  커밋의 대상이 되는 것을 명시
-- **subject** : 최대 50글자가 넘지 않도록 하고 마침표는 찍지 않음
-- **body** : 최대한 작성합니다. **HOW**와 **WHY** 위주로 작성합니다. ~합니다 라는 문체로 작성합니다.
-- **issue**: 이슈에 대한 상세한 설명이 필요한 경우 해당 이슈의 링크를 첨부
-- **참조**: 해당 커밋을 작성하기 위해 참고한 링크를 첨부
+### Branch 전략
 
-### - 브랜치 전략
-#### Format
+Branch 이름의 형식은 다음과 같습니다.
+
 ```
- 타입/목적_브랜치생성날짜
+[유형]/[내용]_[브랜치 생성 날짜]
 ```
 
-#### Example  		
+위 형식을 활용하여 다음과 같이 작성할 수 있습니다.
 ```
-ex)
 feature/search_api_20191219
 refactor/search_api_20191220
 ```
