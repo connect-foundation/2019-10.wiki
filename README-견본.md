@@ -71,6 +71,12 @@ npm run typeorm migration:run
 - AWS RDS
 - AWS ElastiCache
 
+| Client                                                        | Server                          | Database        | Cloud Services                                                                              |   |
+|---------------------------------------------------------------|---------------------------------|-----------------|---------------------------------------------------------------------------------------------|---|
+| - Next.js - TypeScript - react-fetching-library - Material-UI | - NestJS - TypeScript - TypeORM | - MySQL - Redis | - AWS Lambda - AWS Cloudfront - AWS Elastic Transcoder - AWS S3 - AWS RDS - AWS ElastiCache |   |
+|                                                               |                                 |                 |                                                                                             |   |
+|                                                               |                                 |                 |                                                                                             |   |
+
 ## ♆ Git 커밋 및 브랜치 전략
 
 Git을 활용하여 협업할 때 다음과 같은 commit 및 브랜치 명명 규칙을 사용했습니다.
