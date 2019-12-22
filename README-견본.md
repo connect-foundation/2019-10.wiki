@@ -186,6 +186,8 @@ const { payload, error } = useQuery(action);
 
 ## 📺 동영상 업로드 및 인코딩 파이프라인
 
+![](https://user-images.githubusercontent.com/17868599/71316589-33811700-24b5-11ea-9c3d-561b6b4308ff.png)
+
 - 사용자가 파일 업로드를 하기위해서는 람다에게 이 사용자가 S3에 파일을 업로드 할 수 있는지 확인하는 요청을 합니다. 이 요청에 대해 람다는 파일업로드 권한이 있는 사용자에게 Pre-signed url을 응답합니다.
 - Pre-signed url을 받은 사용자는 S3에 파일을 업로드 합니다.
 - 업로드 시 파일외의 컨텐츠들(파일 제목, 설명 등등)을 Server의 인메모리로 저장합니다.
