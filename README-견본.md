@@ -165,17 +165,18 @@ Wedev의 클라이언트 애플리케이션은 높은 수준의 사용자 경험
 
 본 라이브러리를 활용하여 다음과 같이 코드를 작성하여 데이터 요청을 생성할 수 있습니다.
 ```ts
+import { useQuery, Action } from 'react-fetching-library';
+
 export const makeTaglist: Action = (page: number) => ({
   method: 'GET',
   endpoint: `https://wedev.tv/api/tags?page=${page}`,
 });
 
+const action = createTagListAction(1);
 const { payload, error } = useQuery(action);
 ```
 
-- 클라이언트 캐싱 기능
-- 간결한 interface
-- react-fetching-library
+위와 같이 http 요청 정보를 담고 있는 action 객체를 생성하고, react-fetching-library가 제공하는 useQuery에 action 객체를 인자로 전달하여 요청을 생성하게 됩니다.
 
 ## 🎏HTTP Adaptive Streaming
 - MPEG-DASH란?
