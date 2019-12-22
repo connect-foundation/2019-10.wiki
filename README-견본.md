@@ -180,10 +180,6 @@ const { payload, error } = useQuery(action);
 
 위와 같이 http 요청 정보를 담고 있는 action 객체를 생성하고, react-fetching-library가 제공하는 useQuery에 action 객체를 인자로 전달하여 요청을 생성하게 됩니다.
 
-## 🎏HTTP Adaptive Streaming
-- MPEG-DASH란?
-- shaka player로 동영상 재생
-
 ## 📺 동영상 업로드 및 인코딩 파이프라인
 
 ![](https://user-images.githubusercontent.com/17868599/71317488-2835e780-24c5-11ea-9673-995cdf2378a5.png)
@@ -226,8 +222,6 @@ Wedev 서버 애플리케이션은 다음과 같은 아키텍쳐를 가집니다
 
 때떄로 람다 함수는 외부 3자 API에 접근해야하는 경우가 있습니다. Wedev 앱은 github의 3자 인증을 사용하고 있기 때문에 람다가 외부 API에 요청을 생성할 수 있어야 합니다. 이때, NAT 인스턴스를 생성하여 내부 네트워크 주소만을 가지고있는 람다에게 외부 네트워크 주소를 생성해 줌으로써 외부 API요청을 생성할 수 있게 매핑합니다.
 
-## 🏛 모듈 기반의 서버 아키텍쳐
-- 
 
 ## 🔑 인증 아키텍쳐 구성
 - 깃헙 인증 페이지
